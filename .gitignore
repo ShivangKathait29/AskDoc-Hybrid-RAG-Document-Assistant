@@ -1,0 +1,11 @@
+# Local interview / prep notes (do not push)
+behavioral.md
+decision.md
+improvement.md
+interview.md
+
+# Local secrets & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
